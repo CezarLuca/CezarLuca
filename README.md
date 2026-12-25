@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @CezarLuca
-- 👀 I’m interested in web development and machine learning solutions for industrial applications.
-- 🌱 I’m currently learning Typescript and NextJS.
-- 💞️ I’m looking to collaborate on projecs that will help me improve my coding skills and meet new savy people.
+- 👀 I’m interested in Android/iOS apps and machine learning solutions for industrial applications.
+- 🌱 I’m currently learning Kotlin.
+- 💞️ I’m looking to collaborate on projects that will help me improve my coding skills and meet new savy people.
 - 📫 Email me at cezar.luca96@gmail.com 
 
 <!---
